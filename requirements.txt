@@ -1,0 +1,4 @@
+telethon>=1.36,<2
+python-dotenv>=1.0
+tzdata
+qrcode>=7.4

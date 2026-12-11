@@ -1,0 +1,51 @@
+{
+  "limits": {
+    "send_delay_sec": 5,
+    "smtp_timeout_sec": 10,
+    "global_max_per_day": 450,
+    "max_per_hour": 40,
+    "max_per_day": 200
+  },
+  "accounts": [
+    { "name": "main", "session": "main" },
+    { "name": "tech1", "session": "tech1" }
+  ],
+  "businesses": [
+    {
+      "name": "Сайты и таргет",
+      "enabled": true,
+      "email_to": ["client@example.com"],
+      "accounts": ["tech1"],
+      "mode": "all_groups",
+      "include_channels": false,
+      "target_chats": [],
+      "ignore_chats": [],
+      "keywords": ["сайт*", "таргет*", "программа"],
+      "stop_words": ["вакансия", "ищу работу", "резюме", "предлагаю услуги"]
+    },
+    {
+      "name": "Ремонт квартир",
+      "enabled": true,
+      "email_to": ["client@example.com"],
+      "accounts": ["main"],
+      "mode": "all_groups",
+      "include_channels": false,
+      "target_chats": [],
+      "ignore_chats": [],
+      "keywords": ["тесттест", "ремонт квартир", "ремонт*", "отделк*", "кто делает ремонт"],
+      "stop_words": ["вакансия", "ищу работу", "резюме", "предлагаю услуги"]
+    },
+    {
+      "name": "Натяжные потолки",
+      "enabled": false,
+      "email_to": ["client@example.com"],
+      "accounts": ["main"],
+      "mode": "whitelist",
+      "include_channels": false,
+      "target_chats": ["@some_public_chat", "https://t.me/another_chat", -1001234567890],
+      "ignore_chats": [],
+      "keywords": ["натяжн* потол*", "посоветуйте потолки"],
+      "stop_words": ["вакансия", "ищу работу", "резюме"]
+    }
+  ]
+}

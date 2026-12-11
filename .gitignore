@@ -1,0 +1,8 @@
+﻿.env
+.venv/
+__pycache__/
+*.pyc
+data/
+*.session
+*.session-journal
+config/keywords.json
