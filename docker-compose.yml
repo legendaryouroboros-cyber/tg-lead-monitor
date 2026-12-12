@@ -3,6 +3,7 @@ services:
     build: .
     container_name: tg-monitor
     restart: unless-stopped
+    command: sleep infinity
     env_file: .env
     volumes:
       - ../files/data:/app/data
