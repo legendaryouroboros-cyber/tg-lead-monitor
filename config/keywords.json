@@ -7,8 +7,7 @@
     "max_per_day": 200
   },
   "accounts": [
-    { "name": "main", "session": "main" },
-    { "name": "tech1", "session": "tech1" }
+    { "name": "main", "session": "main" }
   ],
   "businesses": [
     {
