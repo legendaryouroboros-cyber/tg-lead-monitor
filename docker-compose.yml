@@ -6,7 +6,7 @@ services:
     env_file: .env
     volumes:
       - ../files/data:/app/data
-      - ../files/config:/app/config
+      - ./config:/app/config
     logging:
       driver: json-file
       options:
