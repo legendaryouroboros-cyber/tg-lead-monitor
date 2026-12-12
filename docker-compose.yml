@@ -5,8 +5,8 @@ services:
     restart: unless-stopped
     env_file: .env
     volumes:
-      - ./data:/app/data        # файлы сессий всех аккаунтов
-      - ./config:/app/config    # keywords.json (папкой, чтобы работала горячая перезагрузка)
+      - ../files/data:/app/data      # файлы сессий (переживают передеплой)
+      - ./config:/app/config         # keywords.json (папкой, для горячей перезагрузки)
     logging:
       driver: json-file
       options:
